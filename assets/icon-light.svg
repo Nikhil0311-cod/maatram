@@ -1,25 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="512" height="512">
   <defs>
     <linearGradient id="bgL" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F2F5FB"/>
+      <stop offset="0%" stop-color="#F6F8FD"/>
       <stop offset="100%" stop-color="#DFE5F2"/>
     </linearGradient>
-    <linearGradient id="accentL" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#6B7BFF"/>
-      <stop offset="100%" stop-color="#514CE0"/>
+    <linearGradient id="backSheet" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#7B8CFF"/>
+      <stop offset="55%" stop-color="#5660E8"/>
+      <stop offset="100%" stop-color="#3C3BB5"/>
+    </linearGradient>
+    <linearGradient id="frontSheet" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#EEF2FB"/>
+      <stop offset="100%" stop-color="#D8E0F2"/>
+    </linearGradient>
+    <linearGradient id="curlFront" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4A4ED6"/>
+      <stop offset="55%" stop-color="#6B7BFF"/>
+      <stop offset="100%" stop-color="#9AAAFF"/>
+    </linearGradient>
+    <linearGradient id="curlBack" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5B67F2"/>
+      <stop offset="100%" stop-color="#AAB8FF"/>
     </linearGradient>
     <filter id="neuL" x="-25%" y="-25%" width="150%" height="150%">
-      <feDropShadow dx="8" dy="10" stdDeviation="9" flood-color="#B8C2D9" flood-opacity="0.72"/>
-      <feDropShadow dx="-6" dy="-6" stdDeviation="7" flood-color="#FFFFFF" flood-opacity="0.95"/>
+      <feDropShadow dx="10" dy="12" stdDeviation="11" flood-color="#B4BED6" flood-opacity="0.72"/>
+      <feDropShadow dx="-8" dy="-8" stdDeviation="10" flood-color="#FFFFFF" flood-opacity="0.95"/>
     </filter>
-    <filter id="glowL" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#5B5CE6" flood-opacity="0.32"/>
+    <filter id="sheetShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="-4" dy="9" stdDeviation="8" flood-color="#0A0D18" flood-opacity="0.22"/>
+    </filter>
+    <filter id="curlShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="-3" dy="4" stdDeviation="4" flood-color="#2B2E8A" flood-opacity="0.34"/>
+    </filter>
+    <filter id="glowBack" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="7" stdDeviation="10" flood-color="#4E5BFF" flood-opacity="0.22"/>
     </filter>
   </defs>
-  <rect x="20" y="20" width="120" height="120" rx="30" fill="url(#bgL)" filter="url(#neuL)" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.7"/>
-  <g filter="url(#glowL)" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M80 46 L112 63 L80 80 L48 63 Z" fill="url(#accentL)"/>
-    <path d="M48 80 L80 97 L112 80" fill="none" stroke="#5B63EE" stroke-width="6.5"/>
-    <path d="M48 96 L80 113 L112 96" fill="none" stroke="#6E7EFF" stroke-width="6.5" stroke-opacity="0.65"/>
+  <rect x="24" y="24" width="208" height="208" rx="48" fill="url(#bgL)" filter="url(#neuL)" stroke="#FFFFFF" stroke-width="1.5"/>
+  <!-- Back Indigo Sheet -->
+  <g filter="url(#glowBack)">
+    <path d="M110 60 h54 l34 34 v72 a14 14 0 0 1 -14 14 h-74 a14 14 0 0 1 -14 -14 v-92 a14 14 0 0 1 14 -14 z" fill="url(#backSheet)"/>
+    <path d="M164 60 v22 a12 12 0 0 0 12 12 h22 z" fill="url(#curlBack)"/>
+  </g>
+  <!-- Front Pearl Sheet -->
+  <g filter="url(#sheetShadow)">
+    <path d="M74 86 h48 l36 36 v66 a14 14 0 0 1 -14 14 h-70 a14 14 0 0 1 -14 -14 v-88 a14 14 0 0 1 14 -14 z" fill="url(#frontSheet)"/>
+    <g filter="url(#curlShadow)">
+      <path d="M122 86 v24 a12 12 0 0 0 12 12 h24 z" fill="url(#curlFront)"/>
+    </g>
+    <!-- Document Lines + Subtle Tamil 'மா' (from மாற்றம் / Maatram) -->
+    <rect x="78" y="136" width="44" height="6" rx="3" fill="#514CE0" opacity="0.9"/>
+    <rect x="78" y="151" width="58" height="5.5" rx="2.75" fill="#98A5CC" opacity="0.62"/>
+    <rect x="78" y="167" width="27" height="5.5" rx="2.75" fill="#98A5CC" opacity="0.46"/>
+    <text x="110" y="174" fill="#514CE0" fill-opacity="0.82" font-family="'Nirmala UI', 'Noto Sans Tamil', 'Latha', sans-serif" font-size="16" font-weight="700">மா</text>
   </g>
 </svg>
