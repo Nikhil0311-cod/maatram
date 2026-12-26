@@ -1,0 +1,60 @@
+Maatram Proprietary License (Early Alpha Binary Distribution)
+=============================================================
+
+Status: 🔒 Proprietary — All Rights Reserved (Free to Download & Test · Closed Source)
+
+Copyright (c) 2026 Nikhil Sharan. All rights reserved.
+
+This repository and its associated GitHub Releases distribute compiled
+Early Alpha binary builds of **Maatram** solely for personal evaluation,
+testing, and feedback. The source code of Maatram is proprietary, closed
+source, and is NOT distributed or licensed under any open-source license.
+
+1. Grant of Limited License
+   Subject to your compliance with this License, Nikhil Sharan grants you a
+   free, limited, non-exclusive, non-transferable, revocable license to
+   download, install, and run the official unmodified compiled binary
+   ("Software") on Windows devices that you own or control, solely for
+   personal evaluation and testing purposes during the Early Alpha period.
+
+2. Restrictions
+   Except as expressly permitted by applicable law, you may NOT:
+   a) Reverse engineer, decompile, disassemble, or otherwise attempt to
+      derive the source code of the Software.
+   b) Copy, modify, adapt, translate, or create derivative works based on
+      the Software.
+   c) Redistribute, mirror, sublicense, rent, lease, sell, or commercially
+      bundle the Software without prior written permission from the copyright
+      holder.
+   d) Remove, alter, or obscure any copyright, trademark, or proprietary
+      notices contained in the Software or its documentation.
+
+3. Proprietary Ownership & Feedback
+   All title, ownership rights, and intellectual property rights in and to
+   Maatram (including its source code, architecture, design, branding, and
+   binaries) remain the exclusive property of Nikhil Sharan. Any bug reports,
+   feature requests, or feedback you voluntarily submit may be used to
+   improve Maatram without obligation or compensation.
+
+4. Third-Party Components
+   Third-party libraries and runtime components bundled with or optionally
+   downloaded by Maatram remain subject to their respective licenses. See
+   THIRD_PARTY_LICENSES.md for complete attributions and notices.
+
+5. Early Alpha — No Warranty
+   THE SOFTWARE IS AN EARLY ALPHA EXPERIMENTAL PREVIEW AND IS PROVIDED
+   "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+   NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE, AND NONINFRINGEMENT. ALWAYS KEEP BACKUPS OF IMPORTANT FILES.
+
+6. Limitation of Liability
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES,
+   DATA LOSS, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
+   OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE
+   USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. Termination
+   This License is effective until terminated. Your rights under this License
+   terminate automatically without notice if you fail to comply with any of
+   its terms. Upon termination, you must cease all use of the Software and
+   delete all copies.

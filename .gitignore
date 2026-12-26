@@ -1,0 +1,43 @@
+# Binary & release artifacts (distributed via GitHub Releases, not Git)
+*.exe
+*.dll
+*.zip
+*.7z
+*.tar.gz
+*.pdb
+*.lib
+*.msi
+*.nsis
+
+# Source code protection — NEVER commit proprietary source to this repo
+*.rs
+*.ts
+*.tsx
+*.js
+*.jsx
+*.css
+*.html
+Cargo.toml
+Cargo.lock
+package.json
+package-lock.json
+tsconfig.json
+crates/
+apps/
+src/
+target/
+node_modules/
+dist/
+_audit_samples/
+tests/
+
+# Secrets & local OS/IDE clutter
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
