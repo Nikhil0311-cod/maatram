@@ -7,8 +7,8 @@
 
   <h1>Maatram</h1>
 
-  <p><strong>Convert, edit, and organize every file — 100% offline.</strong><br/>
-  PDFs, Word docs, slides, images, audio &amp; video in one fast, private Windows desktop app.</p>
+  <p><strong><em>Change never changes.</em></strong></p>
+  <p>Convert, edit, and organize PDFs, docs, slides, images, audio &amp; video — 100% offline.</p>
 
   <p>
     <img alt="Early Alpha" src="https://img.shields.io/badge/Early%20Alpha-v0.1.0--alpha.1-orange?style=flat-square" />
