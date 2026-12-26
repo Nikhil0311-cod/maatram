@@ -1,7 +1,7 @@
 > [!WARNING]
 > **🧪 Early Alpha — Experimental Preview (Active Development · Expect Bugs)**
 >
-> Maatram is currently in **Early Alpha (`v0.1.0-alpha.1`)**. Features, layouts, and workflows are actively evolving and you may encounter rough edges or bugs. Please keep backups of important files while testing, and report any issues — we respond within **48 hours**.
+> Maatram is currently in **Early Alpha (`v0.1.0-alpha.1`)**. Features, layouts, and workflows are actively evolving and you may encounter rough edges or bugs. Please keep backups of important files while testing — **any feature request or bug fix will be fixed within 48 hours**.
 
 # Maatram
 
@@ -15,7 +15,7 @@ No cloud uploads. No file-size caps. No subscriptions. No ads or bundled bloatwa
   <img alt="Closed Source" src="https://img.shields.io/badge/Source-Closed%20Source%20(Binary%20Only)-lightgrey?style=for-the-badge" />
   <img alt="Windows 10/11 x64" src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
   <img alt="100% Offline" src="https://img.shields.io/badge/Privacy-100%25%20Offline%20%26%20Local-2EA043?style=for-the-badge" />
-  <a href="https://github.com/Nikhil0311-cod/maatram/issues"><img alt="48h Response" src="https://img.shields.io/badge/Issues%20%26%20Feedback-%3C%2048h%20Response-6F42C1?style=for-the-badge" /></a>
+  <a href="https://github.com/Nikhil0311-cod/maatram/issues"><img alt="48h Fix Guarantee" src="https://img.shields.io/badge/Feature%20Requests%20%26%20Bug%20Fixes-Fixed%20in%2048%20Hours-6F42C1?style=for-the-badge" /></a>
 </p>
 
 > [!IMPORTANT]
@@ -105,9 +105,9 @@ Most everyday conversion tools force you into a painful trade-off:
 
 ---
 
-## 48-Hour Issue, Bug Report & Feature Request Commitment
+## 48-Hour Feature Request & Bug Fix Commitment
 
-Your feedback directly shapes Maatram! Every **bug report, crash report, issue, or feature request** opened on this repository is triaged and answered within **48 hours**.
+Your feedback directly shapes Maatram! **Any feature request or bug fix reported on this repository will be fixed within 48 hours.**
 
 - **[Report a Bug](https://github.com/Nikhil0311-cod/maatram/issues/new?template=bug_report.md)**
 - **[Request a Feature](https://github.com/Nikhil0311-cod/maatram/issues/new?template=feature_request.md)**
@@ -124,6 +124,6 @@ Copyright © 2026 **Nikhil Sharan**. All rights reserved.
 
 - You may freely download and evaluate the official compiled Windows binary during the Early Alpha period.
 - The source code of Maatram is **proprietary and closed source** and is not publicly distributed or licensed.
-- Redistribution, resale, modification, or reverse engineering is not permitted without written permission.
+- Redistribution, resale, modification, reverse engineering, decompilation, or automated/AI-assisted code extraction is not permitted without written permission.
 
 See [`LICENSE`](./LICENSE) for full terms and [`THIRD_PARTY_LICENSES.md`](./THIRD_PARTY_LICENSES.md) for third-party component notices.
