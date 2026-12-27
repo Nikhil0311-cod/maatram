@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 364" width="960" height="364" role="img" aria-label="Maatram Beta Highlights — User-Requested Features">
+  <defs>
+    <linearGradient id="bgCardL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F4FA"/>
+    </linearGradient>
+    <linearGradient id="accentGradL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5B7CFA"/>
+      <stop offset="100%" stop-color="#3F4FD9"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 14.5px 'Segoe UI', system-ui, -apple-system, sans-serif; fill: #0F172A; }
+      .desc  { font: 400 12px 'Segoe UI', system-ui, -apple-system, sans-serif; fill: #475569; }
+      .tag   { font: 700 9.5px 'Segoe UI', system-ui, sans-serif; fill: #4353D8; letter-spacing: 0.7px; }
+      .card  { fill: url(#bgCardL); stroke: #D5DCEA; stroke-width: 1.2; }
+      .chip  { fill: #E7ECFA; stroke: #C9D3F2; stroke-width: 1; }
+      .icon  { fill: url(#accentGradL); opacity: 0.12; }
+      .glyph { font: 700 14px 'Segoe UI', system-ui, sans-serif; fill: #4353D8; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="364" rx="22" fill="#E6EAF2" stroke="#D1D8E6" stroke-width="1"/>
+
+  <!-- Row 1 -->
+  <g transform="translate(20, 20)">
+    <rect width="296" height="98" rx="16" class="card"/>
+    <rect x="18" y="18" width="32" height="32" rx="9" class="icon"/>
+    <text x="34" y="39" text-anchor="middle" class="glyph">Aa</text>
+    <rect x="208" y="18" width="70" height="19" rx="9.5" class="chip"/>
+    <text x="243" y="31" text-anchor="middle" class="tag">PDF EDIT</text>
+    <text x="18" y="69" class="title">Sejda-Style Inline Editing</text>
+    <text x="18" y="86" class="desc">Click any line to edit — preserves tables &amp; colors</text>
+  </g>
+  <g transform="translate(332, 20)">
+    <rect width="296" height="98" rx="16" class="card"/>
+    <rect x="18" y="18" width="32" height="32" rx="9" class="icon"/>
+    <text x="34" y="39" text-anchor="middle" class="glyph">⊡</text>
+    <rect x="204" y="18" width="74" height="19" rx="9.5" class="chip"/>
+    <text x="241" y="31" text-anchor="middle" class="tag">NEW UX</text>
+    <text x="18" y="69" class="title">Always-Preview Workspace</text>
+    <text x="18" y="86" class="desc">Live media in center, every tool in right sidebar</text>
+  </g>
+  <g transform="translate(644, 20)">
+    <rect width="296" height="98" rx="16" class="card"/>
+    <rect x="18" y="18" width="32" height="32" rx="9" class="icon"/>
+    <text x="34" y="39" text-anchor="middle" class="glyph">⤢</text>
+    <rect x="204" y="18" width="74" height="19" rx="9.5" class="chip"/>
+    <text x="241" y="31" text-anchor="middle" class="tag">PDF TOOL</text>
+    <text x="18" y="69" class="title">Drawable, Resizable Text</text>
+    <text x="18" y="86" class="desc">Drag to draw boxes &amp; resize with corner handles</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(20, 133)">
+    <rect width="296" height="98" rx="16" class="card"/>
+    <rect x="18" y="18" width="32" height="32" rx="9" class="icon"/>
+    <text x="34" y="39" text-anchor="middle" class="glyph">T</text>
+    <rect x="206" y="18" width="72" height="19" rx="9.5" class="chip"/>
+    <text x="242" y="31" text-anchor="middle" class="tag">FONTS</text>
+    <text x="18" y="69" class="title">Live Font Studio &amp; Swap</text>
+    <text x="18" y="86" class="desc">Drop custom fonts &amp; remap safely — no gibberish</text>
+  </g>
+  <g transform="translate(332, 133)">
+    <rect width="296" height="98" rx="16" class="card"/>
+    <rect x="18" y="18" width="32" height="32" rx="9" class="icon"/>
+    <text x="34" y="39" text-anchor="middle" class="glyph">◧</text>
+    <rect x="202" y="18" width="76" height="19" rx="9.5" class="chip"/>
+    <text x="240" y="31" text-anchor="middle" class="tag">IMAGES</text>
+    <text x="18" y="69" class="title">Target-KB &amp; Split Slider</text>
+    <text x="18" y="86" class="desc">Hit 50/100 KB limits + PSNR Before/After slider</text>
+  </g>
+  <g transform="translate(644, 133)">
+    <rect width="296" height="98" rx="16" class="card"/>
+    <rect x="18" y="18" width="32" height="32" rx="9" class="icon"/>
+    <text x="34" y="39" text-anchor="middle" class="glyph">🛡</text>
+    <rect x="202" y="18" width="76" height="19" rx="9.5" class="chip"/>
+    <text x="240" y="31" text-anchor="middle" class="tag">PRIVACY</text>
+    <text x="18" y="69" class="title">Lossless EXIF &amp; GPS Scrub</text>
+    <text x="18" y="86" class="desc">Zero pixel loss on JPG/PNG + AES-256 PDF lock</text>
+  </g>
+
+  <!-- Row 3 -->
+  <g transform="translate(20, 246)">
+    <rect width="296" height="98" rx="16" class="card"/>
+    <rect x="18" y="18" width="32" height="32" rx="9" class="icon"/>
+    <text x="34" y="39" text-anchor="middle" class="glyph">▤</text>
+    <rect x="196" y="18" width="82" height="19" rx="9.5" class="chip"/>
+    <text x="237" y="31" text-anchor="middle" class="tag">ALL 11 PPT</text>
+    <text x="18" y="69" class="title">Deck X-Ray &amp; Compress</text>
+    <text x="18" y="86" class="desc">Audit fonts, shrink media, strip notes &amp; diff decks</text>
+  </g>
+  <g transform="translate(332, 246)">
+    <rect width="296" height="98" rx="16" class="card"/>
+    <rect x="18" y="18" width="32" height="32" rx="9" class="icon"/>
+    <text x="34" y="39" text-anchor="middle" class="glyph">⊞</text>
+    <rect x="198" y="18" width="80" height="19" rx="9.5" class="chip"/>
+    <text x="238" y="31" text-anchor="middle" class="tag">DOCS / XL</text>
+    <text x="18" y="69" class="title">XLSX, MD &amp; Text Hygiene</text>
+    <text x="18" y="86" class="desc">GFM MD ↔ DOCX, dedupe rows, EOL &amp; LCS diff</text>
+  </g>
+  <g transform="translate(644, 246)">
+    <rect width="296" height="98" rx="16" class="card"/>
+    <rect x="18" y="18" width="32" height="32" rx="9" class="icon"/>
+    <text x="34" y="39" text-anchor="middle" class="glyph">↗</text>
+    <rect x="196" y="18" width="82" height="19" rx="9.5" class="chip"/>
+    <text x="237" y="31" text-anchor="middle" class="tag">1-CLICK</text>
+    <text x="18" y="69" class="title">Instant Open &amp; Opt-In AV</text>
+    <text x="18" y="86" class="desc">Open outputs from status bar + optional FFmpeg</text>
+  </g>
+</svg>
