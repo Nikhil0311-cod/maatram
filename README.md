@@ -8,13 +8,13 @@
   <h1>Maatram</h1>
 
   <p><strong><em>Change never changes.</em></strong></p>
-  <p>Convert, edit, compress, scrub &amp; organize PDFs, docs, slides, spreadsheets, images, audio &amp; video — <strong>100% offline.</strong></p>
+  <p>A blazing-fast <strong>Rust-powered</strong> app to convert, edit, compress, scrub &amp; organize PDFs, docs, slides, spreadsheets, images, audio &amp; video — <strong>100% offline.</strong></p>
 
   <p>
     <img alt="Beta" src="https://img.shields.io/badge/Beta-v0.2.0--beta.1-5B7CFA?style=for-the-badge" />
+    <img alt="Built in Rust" src="https://img.shields.io/badge/Built%20in-Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
     <img alt="Windows x64" src="https://img.shields.io/badge/Windows%2010%2F11-x64-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
     <img alt="100% Offline" src="https://img.shields.io/badge/100%25-Offline-10B981?style=for-the-badge" />
-    <img alt="Zero Ads" src="https://img.shields.io/badge/Ads-Zero-111111?style=for-the-badge" />
     <img alt="48h Fix Promise" src="https://img.shields.io/badge/Fixes%20%26%20Requests-48%20Hours-7C3AED?style=for-the-badge" />
   </p>
 
