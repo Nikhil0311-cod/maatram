@@ -11,7 +11,7 @@
   <p>A blazing-fast <strong>Rust-powered</strong> app to convert, edit, compress, scrub &amp; organize PDFs, docs, slides, spreadsheets, images, audio &amp; video — <strong>100% offline.</strong></p>
 
   <p>
-    <img alt="Beta" src="https://img.shields.io/badge/Beta-v0.2.0--beta.2-5B7CFA?style=for-the-badge" />
+    <img alt="Beta" src="https://img.shields.io/badge/Beta-v0.2.0--beta.3-5B7CFA?style=for-the-badge" />
     <img alt="Built in Rust" src="https://img.shields.io/badge/Built%20in-Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
     <img alt="Windows x64" src="https://img.shields.io/badge/Windows%2010%2F11-x64-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
     <img alt="100% Offline" src="https://img.shields.io/badge/100%25-Offline-10B981?style=for-the-badge" />
@@ -19,7 +19,7 @@
   </p>
 
   <p>
-    <a href="https://github.com/Nikhil0311-cod/maatram/releases/tag/v0.2.0-beta.2">
+    <a href="https://github.com/Nikhil0311-cod/maatram/releases/tag/v0.2.0-beta.3">
       <img alt="Download Beta for Windows x64" src="https://img.shields.io/badge/Download%20Beta%20(Windows%20x64%20%E2%80%A2%208.1%20MB)-5B7CFA?style=for-the-badge&logo=windows&logoColor=white" />
     </a>
     &nbsp;
@@ -28,7 +28,7 @@
     </a>
   </p>
 
-  <p><sub><strong>Beta Release (`v0.2.0-beta.2`):</strong> Fast, tested, and ready for daily use — keep backups for mission-critical files while we polish toward v1.0.</sub></p>
+  <p><sub><strong>Beta Release (`v0.2.0-beta.3`):</strong> Fast, tested, and ready for daily use — keep backups for mission-critical files while we polish toward v1.0.</sub></p>
 </div>
 
 ---
@@ -49,7 +49,7 @@ Most file converters make you upload private files to ad-heavy websites, pay mon
 
 - **Zero uploads. Zero accounts. Zero ads.** Everything runs locally in Rust + native C++ (`PDFium`).
 - **Always-Preview workspace.** Your live file stays centered on every tab while every control sits neatly in the right sidebar.
-- **Built & verified with real-world files.** **`100 / 100`** automated Rust atomic-oracle & regression tests pass across PDF, Office, Presentations, Images, Video, and Audio.
+- **Built & verified with real-world files.** **`100 / 100`** automated Rust atomic-oracle & regression tests pass across PDF, Office, Presentations, Images, Video, and Audio, plus **`98 / 98`** verified IPC commands.
 
 <br/>
 
@@ -78,7 +78,7 @@ Most file converters make you upload private files to ad-heavy websites, pay mon
 
 ---
 
-## What's New in `v0.2.0-beta.2`
+## What's New in `v0.2.0-beta.3`
 
 <div align="center">
   <picture>
@@ -90,12 +90,11 @@ Most file converters make you upload private files to ad-heavy websites, pay mon
 
 <br/>
 
+- **Built-In Stream / OS / Arch-Aware GitHub Auto-Updater** — Automatically checks GitHub Releases matching your **exact version stream** (`beta`) and **exact platform/arch variant** (`win64`), surfaces a sleek top-bar notifier pill, verifies `SHA256SUMS.txt`, and updates & restarts seamlessly from **Settings → Updates**.
 - **Video Pro Studio** — Stream & GPS X-Ray (HDR/10-bit detection), 1-click lossless metadata scrub, instant container remux (`MP4`, `MKV`, `MOV`, `TS`, `M4V`), mixed-codec merge with automatic `concat` filtergraph fallback, frame stills extractor (`JPG`/`PNG`), and playback speed (`0.25×–4.0×`).
 - **Audio Pro Studio** — Interactive 96-bar peak waveform visualizer, ID3/Vorbis X-Ray & cover-art detection, lossless tag scrub, audio merge, and Audio FX (fade-in/out, silence trim, `0.5×–2.0×` speed).
-- **Universal Privacy Shield** — Live Share-Readiness badge across Presentations, Images, Video, and Audio.
-- **Smart Workflows (Recipes)** — 5 one-click offline multi-step pipelines (*Confidential PDF Send*, *Client Deck Handout*, *Social-Ready Video Clip*, *Web-Ready Photo Pack*, *Podcast Clean Audio*).
-- **Apple-Inspired Spring Motion & Tactile Haptics** — Smooth GPU-composited animations, Spotlight `Ctrl+K` reveal, optional Web Audio micro-haptic feedback, zero panel juggling (`overscroll-behavior: none`), and a **razor-sharp full-bleed Windows taskbar icon**.
-- **Cleaner Settings & Fixed Folder Reveal** — Single expandable **Modules** section, embedded **Third-Party Licenses** viewer (`277` Rust crates + `133` npm libraries), and exact file selection when clicking **Folder** in the Batch Queue.
+- **Universal Privacy Shield & Smart Workflows (Recipes)** — Live Share-Readiness badge across Presentations, Images, Video, and Audio, plus 5 one-click offline multi-step pipelines.
+- **Apple-Inspired Spring Motion, Haptics & Crisp Taskbar Icon** — Smooth spring curves, Spotlight `Ctrl+K` reveal, optional Web Audio micro-haptics, `overscroll-behavior: none` (zero UI juggling), and a razor-sharp full-bleed Windows taskbar icon.
 
 ---
 
@@ -124,10 +123,10 @@ Most file converters make you upload private files to ad-heavy websites, pay mon
 
 ## Try It in 30 Seconds
 
-1. **[Download `Maatram-v0.2.0-beta.2-win64.zip`](https://github.com/Nikhil0311-cod/maatram/releases/tag/v0.2.0-beta.2)** (`8.1 MB`) and extract it.
+1. **[Download `Maatram-v0.2.0-beta.3-win64.zip`](https://github.com/Nikhil0311-cod/maatram/releases/tag/v0.2.0-beta.3)** (`8.1 MB`) and extract it.
 2. Double-click **`maatram-desktop.exe`** *(keep `pdfium.dll` in the same folder)*.  
    <sub>If Windows SmartScreen appears on this unsigned Beta build, click **More info → Run anyway**.</sub>
-3. Drop any file in — or open **Settings → Modules** to enable Audio, Video & Pro Images.
+3. Drop any file in — or open **Settings → Modules** to enable Audio, Video & Pro Images. Future `beta` (`win64`) updates will notify you automatically in the top bar.
 
 ---
 
@@ -144,8 +143,8 @@ Found a bug or missing a format? **Any feature request or bug fix will be fixed 
   - Windows **x64** only (unsigned Beta build).
   - `PSD` and `DDS` are read-only; `QOI` is full read/write in pure Rust.
   - AI ONNX watermark inpainting is planned for a future release.
-  - Verify downloads with [`SHA256SUMS.txt`](https://github.com/Nikhil0311-cod/maatram/releases/download/v0.2.0-beta.2/SHA256SUMS.txt).
-  - `Maatram-v0.2.0-beta.2-win64.zip` SHA-256: `531a7ae17ae91d4a83da95cca9c71c7d210272054f67a82b6b90b605121856a3`
+  - Verify downloads with [`SHA256SUMS.txt`](https://github.com/Nikhil0311-cod/maatram/releases/download/v0.2.0-beta.3/SHA256SUMS.txt).
+  - `Maatram-v0.2.0-beta.3-win64.zip` SHA-256: `d14d4e134bc66d48f5f594428d05af89676e1646f780b68da35e278ee0b25d5c`
 </details>
 
 ---
