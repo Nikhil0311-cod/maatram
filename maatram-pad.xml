@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>3.11</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>Manual</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description (PAD) for Maatram</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Nikhil Sharan (Thigazh)</Company_Name>
+    <Country>India</Country>
+    <Company_WebSite_URL>https://maatram.demonstrate.website/</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Nikhil</Author_First_Name>
+      <Author_Last_Name>Sharan</Author_Last_Name>
+      <Author_Email>thigazh0311@gmail.com</Author_Email>
+      <Contact_First_Name>Nikhil</Contact_First_Name>
+      <Contact_Last_Name>Sharan</Contact_Last_Name>
+      <Contact_Email>thigazh0311@gmail.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Support_Email>thigazh0311@gmail.com</Support_Email>
+      <General_Email>thigazh0311@gmail.com</General_Email>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Maatram</Program_Name>
+    <Program_Version>0.2.0-beta.4</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>29</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>0</Program_Cost_Dollars>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>Beta</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Win10,Win11,Windows x64</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Change_Info>Added custom neumorphic Windows file picker and themed completed files viewer with live previews.</Program_Change_Info>
+    <Program_Category_Class>System Utilities::File Management</Program_Category_Class>
+    <Program_Specific_Category>Utilities</Program_Specific_Category>
+    <Program_Categories>PDF,Document Conversion,Media Converter,Image Converter,Audio Video,Privacy,Offline,Freeware</Program_Categories>
+    <Program_System_Requirements>Windows 10 or Windows 11 (64-bit)</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes>8889289</File_Size_Bytes>
+      <File_Size_K>8681</File_Size_K>
+      <File_Size_MB>8.48</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>PDF editor, PDF converter, offline media converter, Rust, freeware, portable, document converter, image converter, audio video converter, metadata scrubber, privacy, zero ads</Keywords>
+      <Char_Desc_45>All-in-one 8.5 MB offline Rust media app.</Char_Desc_45>
+      <Char_Desc_80>Your all-in-one media app that's just 8.5 MB and built in Rust. 100% offline.</Char_Desc_80>
+      <Char_Desc_250>Your all-in-one media app that's just 8.5 MB and built in Rust. 100% offline, zero ads, and proprietary freeware for editing, converting, compressing, and sanitizing PDFs, docs, slides, spreadsheets, images, audio, and video on Windows 10/11.</Char_Desc_250>
+      <Char_Desc_450>Your all-in-one media app that's just 8.5 MB and built in Rust. Stop uploading private files to ad-heavy websites. Maatram is a 100% offline Windows studio for PDFs (inline edit, Smart Font Studio, AES-256 lock, redaction, sign, OCR, compress), docs and sheets (DOCX, MD, XLSX, CSV, JSON), presentations (11 formats), images (21 formats), audio/video, and mixed-format batch normalization. Proprietary freeware with zero ads and zero telemetry.</Char_Desc_450>
+      <Char_Desc_2000>Maatram is your all-in-one media app that's just 8.5 MB and built in Rust — built so you never have to upload private files to ad-heavy online converter websites again.
+
+Six Studios in One Lightweight App:
+- PDF Studio: Live preview, inline text editing at exact coordinates, drawable text boxes, file-wide Smart Font Studio, AES-256 encryption, true bitmap redaction, signing, watermark/Bates numbering, offline OCR, Target-KB compression, Split-Slider compare, merge, split, rotate, reorder, and 23+ format exports.
+- Docs &amp; Sheets: DOCX, DOC, ODT, RTF, HTML, MD, TXT, EPUB, TEX, XLSX, ODS, CSV, CSV (;), TSV, and JSON — including GFM Markdown to DOCX, Spreadsheet Hygiene, Text Hygiene, LCS diff, merge, split, and sanitize.
+- Presentations: All 11 formats (PPTX, PPT, PPTM, PPSX, PPSM, PPS, POTX, POTM, POT, ODP, FODP) with thumbnails, speaker notes export, Deck X-Ray, global font swap, media compression, sanitize, safe media extract, deck LCS diff, and SmartArt replace.
+- Images: 21 formats (JPG, PNG, WebP, AVIF, HEIC, JXL, TIFF, TGA, PPM, PCX, EXR, BMP, GIF, ICO, SVG, QOI, PSD/DDS read) with EXIF auto-orient, Target-KB compress, Before/After Split Slider, lossless EXIF/GPS scrub, and multi-image to PDF.
+- Audio &amp; Video: 17 audio formats + 9 video containers with waveform visualizer, Audio FX, Stream/GPS X-Ray, lossless remux/merge/scrub, presets, filters, subtitle burn-in, and frame stills (optional SHA-256 verified FFmpeg download in Settings -&gt; Modules).
+- Batch Normalizer: Drop mixed file types together to normalize everything in one click or combine into one clean PDF.
+
+Privacy &amp; Licensing:
+- Proprietary Freeware (All Rights Reserved, free binary, closed source)
+- 100% offline processing — zero uploads, zero ads, zero trackers, zero accounts
+- Verified on the Microsoft Store (zero SmartScreen warnings, auto-updates)
+- Portable ZIP SHA-256: 785b2946b8c9c5d9d69bf7d4430614758e0d1055518f265248a1e1ba2fa1bbf7</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://maatram.demonstrate.website/</Application_Info_URL>
+      <Application_Order_URL>https://apps.microsoft.com/detail/9N1KQ5TSTND9</Application_Order_URL>
+      <Application_Screenshot_URL>https://raw.githubusercontent.com/Nikhil0311-cod/maatram/main/assets/maatram-dark.jpg</Application_Screenshot_URL>
+      <Application_Icon_URL>https://raw.githubusercontent.com/Nikhil0311-cod/maatram/main/assets/icon-dark.svg</Application_Icon_URL>
+      <Application_XML_File_URL>https://raw.githubusercontent.com/Nikhil0311-cod/maatram/main/maatram-pad.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/Nikhil0311-cod/maatram/releases/download/v0.2.0-beta.4/Maatram-v0.2.0-beta.4-win64.zip</Primary_Download_URL>
+      <Secondary_Download_URL>https://github.com/Nikhil0311-cod/maatram/releases/download/v0.2.0-beta.4/Maatram_0.2.0-beta.4_x64-setup.exe</Secondary_Download_URL>
+      <Additional_Download_URL_1>https://apps.microsoft.com/detail/9N1KQ5TSTND9</Additional_Download_URL_1>
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>Freeware binary may be redistributed with attribution and unmodified checksum. Closed-source proprietary software; reverse engineering, decompilation, and automated code extraction are prohibited.</Distribution_Permissions>
+    <EULA>Proprietary — All Rights Reserved (Free Binary, Closed Source). Copyright 2026 Nikhil Sharan.</EULA>
+  </Permissions>
+</XML_DIZ_INFO>
