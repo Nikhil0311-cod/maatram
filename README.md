@@ -19,7 +19,7 @@
   <p>
     <sub>
       <strong>Verified 1-click install</strong> · Zero SmartScreen warnings · Automatic updates · Windows 10/11 (x64)<br/>
-      <a href="https://maatram-support.thigazh0311.workers.dev/">Support &amp; FAQ</a>
+      <a href="https://maatram.demonstrate.website/">Official Website</a> &nbsp;·&nbsp; <a href="https://maatram-support.thigazh0311.workers.dev/">Support &amp; FAQ</a>
       &nbsp;·&nbsp;
       <a href="https://maatram-support.thigazh0311.workers.dev/privacy">Privacy Policy</a>
       &nbsp;·&nbsp;
@@ -161,6 +161,6 @@ Found a bug or missing a format? **Every bug report or feature request is review
     <a href="./THIRD_PARTY_LICENSES.md">Third-Party Notices</a> ·
     <a href="https://maatram-support.thigazh0311.workers.dev/privacy">Privacy Policy</a>
     <br/>
-    Copyright © 2026 Nikhil Sharan · Unauthorized reverse engineering, decompilation, or automated/AI-assisted code extraction is prohibited.
+    Copyright © 2026 Thigazh — Designed by Human. Built with AI. · Unauthorized reverse engineering, decompilation, or automated/AI-assisted code extraction is prohibited.
   </sub>
 </p>
