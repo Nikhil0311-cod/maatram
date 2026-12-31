@@ -8,7 +8,7 @@
   <h1>Maatram</h1>
 
   <p><strong>Stop uploading private files to ad-heavy websites.</strong><br/>
-  One <strong>8.5 MB offline Rust studio</strong> for PDFs, docs, slides, spreadsheets, images, audio &amp; video.</p>
+  <strong>Your all-in-one media app that's just 8.5 MB and built in Rust</strong> — for PDFs, docs, slides, spreadsheets, images, audio &amp; video.</p>
 
   <p>
     <a href="https://apps.microsoft.com/detail/9N1KQ5TSTND9">
