@@ -14,16 +14,24 @@
     <a href="https://apps.microsoft.com/detail/9N1KQ5TSTND9">
       <img alt="Get it from Microsoft Store" src="https://img.shields.io/badge/GET%20IT%20FROM-MICROSOFT%20STORE-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" height="42" />
     </a>
+    &nbsp;
+    <a href="https://github.com/Nikhil0311-cod/maatram/releases/tag/v0.2.0-beta.5">
+      <img alt="Download Android APK Beta" src="https://img.shields.io/badge/DOWNLOAD%20BETA-ANDROID%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" height="42" />
+    </a>
   </p>
 
   <p>
     <sub>
-      <strong>Verified 1-click install</strong> · Zero SmartScreen warnings · Automatic updates · Windows 10/11 (x64)<br/>
-      <a href="https://maatram.demonstrate.website/">Official Website</a> &nbsp;·&nbsp; <a href="https://maatram-support.thigazh0311.workers.dev/">Support &amp; FAQ</a>
+      <strong>Verified 1-click install</strong> · Zero SmartScreen warnings · Automatic updates · Windows 10/11 (x64) · Android 12+ (APK Beta)<br/>
+      <a href="https://maatram.demonstrate.website/">Official Website</a>
+      &nbsp;·&nbsp;
+      <a href="https://maatram-support.thigazh0311.workers.dev/">Support &amp; FAQ</a>
       &nbsp;·&nbsp;
       <a href="https://maatram-support.thigazh0311.workers.dev/privacy">Privacy Policy</a>
       &nbsp;·&nbsp;
-      <a href="https://github.com/Nikhil0311-cod/maatram/releases/tag/v0.2.0-beta.4">Manual Release (GitHub)</a>
+      <a href="https://github.com/Nikhil0311-cod/maatram/releases/tag/v0.2.0-beta.4">Manual Release (Windows)</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/Nikhil0311-cod/maatram/releases/tag/v0.2.0-beta.5">Android APK (v0.2.0-beta.5)</a>
     </sub>
   </p>
 
@@ -67,11 +75,11 @@
 
 | | Maatram | Typical Online Converters |
 | :--- | :--- | :--- |
-| **Privacy** | **100% offline** — files never leave your PC | Uploaded to remote servers |
+| **Privacy** | **100% offline** — files never leave your device | Uploaded to remote servers |
 | **Cost &amp; Ads** | **No accounts, no ads, no popups** | Daily limits &amp; paywalls |
 | **Footprint** | **8.5 MB** native Rust + PDFium | 200+ MB Electron / web bloat |
 | **Reliability** | **100 / 100** automated regression tests + **98 / 98** IPC checks | Inconsistent output |
-| **Install** | **Microsoft Store** verified &amp; auto-updated | Unsigned executables |
+| **Install** | **Microsoft Store** (Windows) &amp; signed Android APK | Unsigned executables |
 
 ---
 
@@ -130,6 +138,41 @@
      `Maatram-v0.2.0-beta.4-win64.zip` SHA-256: `785b2946b8c9c5d9d69bf7d4430614758e0d1055518f265248a1e1ba2fa1bbf7`
   4. `PSD` and `DDS` are read-only; `QOI` is full read/write in pure Rust.
 </details>
+
+---
+
+## Install on Android *(Beta APK)*
+
+<p>
+  <a href="https://github.com/Nikhil0311-cod/maatram/releases/tag/v0.2.0-beta.5">
+    <img alt="Download Maatram Android APK Beta" src="https://img.shields.io/badge/Download%20Beta-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  </a>
+</p>
+
+Requires **Android 12+ (API 31+)**. Same offline engine, signed release builds, and built-in updater (`versionCode 2006`).
+
+- **[`Maatram-v0.2.0-beta.5-android-arm64.apk`](https://github.com/Nikhil0311-cod/maatram/releases/download/v0.2.0-beta.5/Maatram-v0.2.0-beta.5-android-arm64.apk)** (`21.95 MB`) — Physical Android phones &amp; tablets (`arm64-v8a`)  
+  SHA-256: `578b8bf182180d1ba7fc54bcc82f420b3aaf48e009defecbabf9cea5d51a858a`
+- **[`Maatram-v0.2.0-beta.5-android-x64.apk`](https://github.com/Nikhil0311-cod/maatram/releases/download/v0.2.0-beta.5/Maatram-v0.2.0-beta.5-android-x64.apk)** (`22.95 MB`) — Android emulators / `x86_64` devices  
+  SHA-256: `af155cc9681fb929fa4af3dfaca22df776fe3ae55f25e5a951527c2b43f19d47`
+- Verify checksums with [`SHA256SUMS.txt`](https://github.com/Nikhil0311-cod/maatram/releases/download/v0.2.0-beta.5/SHA256SUMS.txt).
+
+**Included on Android:**
+- **Bundled FFmpeg 7.1** with dynamic runtime encoder probing and clean container/codec fallbacks.
+- **Built-in updater** compatible with `v0.2.0-beta.4` (same signing key).
+- **Keep converted files as a copy** (ON by default) — automatically saves a copy of every output to `Downloads/Maatram/`.
+
+---
+
+## What's New in `v0.2.0-beta.5` (Android Beta)
+
+- **Floating Neumorphic Error Notification Card** — Replaced the flat pink inline banner with a sculpted 3D neumorphic error card matching the progress card and job-done notification bar.
+- **Live Conversion Progress Bar** — Added a floating mobile conversion progress card with asymptotic easing and percentage indicator inside primary CTAs.
+- **Cleaner Completion UX** — Removed the duplicate inline completion pill on mobile; all results surface through the floating action bar (Share / Save / Open).
+- **Portaled Third-Party Licenses Sheet** — Full-viewport portal above the dock with clean stacked rows.
+- **Compositor-Thread Fluid Drawer** — Rewrote bottom sheet transitions on pure GPU `transform` animations with hard clipping above the dock, pinned CTAs, and reliable Expand/Full/Collapse controls.
+- **Keep Converted Files as a Copy (ON by default)** — Settings toggle that automatically saves a copy of every converted output to `Downloads/Maatram/`.
+- **Bundled Android FFmpeg 7.1 &amp; Universal Encoder Probing** — Scoped `LD_LIBRARY_PATH` across all FFmpeg/FFprobe calls with dynamic runtime encoder probing.
 
 ---
 
